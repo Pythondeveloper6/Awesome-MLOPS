@@ -222,6 +222,7 @@ Welcome to Awesome MLOps! This repository aims to gather the best resources rela
 - [feast](https://github.com/feast-dev/feast) - an open-source feature store with a centralized and scalable platform for managing, serving, and discovering features in MLOps workflows
 - [Paperspace](https://www.paperspace.com/artificial-intelligence) - a platform for building and scaling AI applications
 - [Charmed Kubeflow](https://charmed-kubeflow.io/) - The fully supported MLOps platform for any cloud
+- [Apidly Cloud](https://apidly.com/?utm_source=github.com&utm_medium=directory&utm_campaign=dir_2612) - Managed GPU servers for AI, billed by the second from prepaid credit. Templates for ComfyUI, vLLM, Jupyter and fine-tuning, OpenAI-compatible endpoints, REST API, CLI and SDKs.
 
 
 
